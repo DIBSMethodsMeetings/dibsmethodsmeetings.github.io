@@ -193,9 +193,9 @@ permalink: /schedule
     <span class="schedule-topic">No meeting &mdash; SSSP Conference</span>
   </div>
 
-  <div class="schedule-item">
+  <div class="schedule-item is-off">
     <span class="schedule-date">11/20</span> &mdash;
-    <span class="schedule-topic">Open Slot for Workshop</span>
+    <span class="schedule-topic">No meeting</span>
   </div>
 
   <div class="schedule-item is-off">
@@ -205,7 +205,8 @@ permalink: /schedule
 
   <div class="schedule-item">
     <span class="schedule-date">12/4</span> &mdash;
-    <span class="schedule-topic">Open Slot for Workshop</span>
+    <span class="schedule-topic">NumPy for Behavioral Data</span>
+    <span class="schedule-presenter">(Jim Zhang)</span>
   </div>
 
 </div>
