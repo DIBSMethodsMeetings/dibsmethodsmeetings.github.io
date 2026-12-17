@@ -212,7 +212,7 @@ permalink: /schedule
 </div>
 
 <div class="schedule-note">
-Want to give a talk, or have a general inquiry? Reach out to <a href="mailto:deborah.cesarini@duke.edu">Deborah Cesarini</a> or <a href="mailto:jaime.rios@duke.edu">Jaime Rios</a>.
+Want to give a talk, or have a general inquiry? Reach out to <a href="mailto:kaylee.miceli@duke.edu">Kaylee Miceli, <a href="mailto:deborah.cesarini@duke.edu">Deborah Cesarini</a> and/or <a href="mailto:jaime.rios@duke.edu">Jaime Rios</a>.
 </div>
 
 </div>
